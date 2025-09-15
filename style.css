@@ -1,0 +1,52 @@
+body{
+    font-family: sans-serif;
+    font-size: 20px;
+    background-image: url(gallery/back.png);    
+    background-size: cover;
+    background-position: fixed;  
+    background-repeat: no-repeat;
+    
+    
+}
+h1,h2,h3,h4,h5,h6{
+    color: ghostwhite;
+    text-align: center;
+    text-decoration-thickness: from-font;
+    text-decoration-color: red;
+    text-decoration-style: wavy;
+    text-underline-offset: 5px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    word-spacing:10px;
+    justify-content: center;
+    align-items: center;
+}
+
+p{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: medium;
+    word-spacing: 2PX;
+    
+}
+footer{
+    color: rgb(0, 0, 0);
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    position:relative;
+    
+}
+img{
+    box-shadow: 0caption-side bottom;
+    border:  5px solid ;
+    border-radius: 50px;
+    width: 30opx;
+}
+    
+    
+
+
+
+
+
+
